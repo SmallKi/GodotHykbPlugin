@@ -16,5 +16,11 @@ dependencyResolutionManagement {
 }
 
 // TODO: Update project's name.
-rootProject.name = "GodotAndroidPluginTemplate"
+rootProject.name = "GodotHykbPlugin"
 include(":plugin")
+
+include(":common")
+include(":archive")
+include(":anti")
+include(":achievement")
+include(":login")

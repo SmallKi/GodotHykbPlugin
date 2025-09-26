@@ -6,10 +6,10 @@ plugins {
 }
 
 // TODO: Update value to your plugin's name.
-val pluginName = "GodotAndroidPluginTemplate"
+val pluginName = "GodotHykb"
 
 // TODO: Update value to match your plugin's package name.
-val pluginPackageName = "org.godotengine.plugin.android.template"
+val pluginPackageName = "org.wanderdream.plugin.godot.hykb"
 
 android {
     namespace = pluginPackageName
@@ -38,8 +38,13 @@ android {
 }
 
 dependencies {
-    implementation("org.godotengine:godot:4.3.0.stable")
+    implementation("org.godotengine:godot:4.4.1.stable")
     // TODO: Additional dependencies should be added to export_plugin.gd as well.
+    implementation(project(":common"))
+    implementation(project(":anti"))
+    implementation(project(":achievement"))
+    implementation(project(":archive"))
+    implementation(project(":login"))
 }
 
 // BUILD TASKS DEFINITION
